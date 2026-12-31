@@ -50,6 +50,19 @@
   "2026-12-30:PLTR:hi52": "2026-12-30",
   "2026-12-30:JNJ:setup:pullback": "2026-12-30",
   "2026-12-30:KO:setup:pullback": "2026-12-30",
-  "2026-12-30:PG:setup:pullback": "2026-12-30"
+  "2026-12-30:PG:setup:pullback": "2026-12-30",
+  "2026-12-31:AAPL:setup:pullback": "2026-12-31",
+  "2026-12-31:AMZN:setup:trend": "2026-12-31",
+  "2026-12-31:META:setup:trend": "2026-12-31",
+  "2026-12-31:TSLA:setup:pullback": "2026-12-31",
+  "2026-12-31:BRK-B:setup:trend": "2026-12-31",
+  "2026-12-31:V:setup:trend": "2026-12-31",
+  "2026-12-31:MA:setup:trend": "2026-12-31",
+  "2026-12-31:WMT:setup:pullback": "2026-12-31",
+  "2026-12-31:COST:setup:pullback": "2026-12-31",
+  "2026-12-31:NFLX:x50_down": "2026-12-31",
+  "2026-12-31:PLTR:rsi_high": "2026-12-31",
+  "2026-12-31:PG:setup:pullback": "2026-12-31",
+  "2026-12-31:KO:setup:pullback": "2026-12-31"
  }
 }
